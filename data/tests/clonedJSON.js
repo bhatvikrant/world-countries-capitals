@@ -1993,7 +1993,7 @@ module.exports = [
   {
     "country": "romania",
     "capital": "bucharest",
-    "currency": "romanian rupee",
+    "currency": "leu",
     "native_language": ["romanian"],
     "famous_for": "dracula",
     "phone_code": "+40",
